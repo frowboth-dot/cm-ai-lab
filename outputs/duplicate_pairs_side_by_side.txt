@@ -1,0 +1,265 @@
+PAIR 1: RFI-189 vs RFI-199  (9 days apart)
+field                 RFI-189                             RFI-199                             
+* date_submitted      2026-08-10                          2026-08-19                          
+  discipline          Architectural                       Architectural                       
+  subject             Ceiling height conflict in Room 21  Ceiling height conflict in Room 21  
+  submitted_by        General Contractor (self-perform)   General Contractor (self-perform)   
+* priority            Medium                              Low                                 
+  assigned_to         Architect                           Architect                           
+* date_required       2026-08-17                          2026-08-29                          
+* date_answered       2026-08-18                          2026-08-23                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 2: RFI-104 vs RFI-110  (5 days apart)
+field                 RFI-104                             RFI-110                             
+* date_submitted      2026-04-29                          2026-05-04                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+  priority            Medium                              Medium                              
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-06                          2026-05-11                          
+* date_answered       2026-05-24                          2026-05-17                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 3: RFI-104 vs RFI-118  (12 days apart)
+field                 RFI-104                             RFI-118                             
+* date_submitted      2026-04-29                          2026-05-11                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+* priority            Medium                              Low                                 
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-06                          2026-05-21                          
+* date_answered       2026-05-24                          2026-06-06                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 4: RFI-104 vs RFI-124  (14 days apart)
+field                 RFI-104                             RFI-124                             
+* date_submitted      2026-04-29                          2026-05-13                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+  priority            Medium                              Medium                              
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-06                          2026-05-20                          
+* date_answered       2026-05-24                                                              
+* status              Closed                              Open                                
+* cost_impact         No                                  TBD                                 
+  schedule_impact_days0                                   0                                   
+
+PAIR 5: RFI-110 vs RFI-118  (7 days apart)
+field                 RFI-110                             RFI-118                             
+* date_submitted      2026-05-04                          2026-05-11                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+* priority            Medium                              Low                                 
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-11                          2026-05-21                          
+* date_answered       2026-05-17                          2026-06-06                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 6: RFI-110 vs RFI-124  (9 days apart)
+field                 RFI-110                             RFI-124                             
+* date_submitted      2026-05-04                          2026-05-13                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+  priority            Medium                              Medium                              
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-11                          2026-05-20                          
+* date_answered       2026-05-17                                                              
+* status              Closed                              Open                                
+* cost_impact         No                                  TBD                                 
+  schedule_impact_days0                                   0                                   
+
+PAIR 7: RFI-118 vs RFI-124  (2 days apart)
+field                 RFI-118                             RFI-124                             
+* date_submitted      2026-05-11                          2026-05-13                          
+  discipline          Fire Protection                     Fire Protection                     
+  subject             Fire riser room clearance           Fire riser room clearance           
+  submitted_by        Sentinel Fire Protection            Sentinel Fire Protection            
+* priority            Low                                 Medium                              
+  assigned_to         MEP Engineer                        MEP Engineer                        
+* date_required       2026-05-21                          2026-05-20                          
+* date_answered       2026-06-06                                                              
+* status              Closed                              Open                                
+* cost_impact         No                                  TBD                                 
+  schedule_impact_days0                                   0                                   
+
+PAIR 8: RFI-105 vs RFI-113  (4 days apart)
+field                 RFI-105                             RFI-113                             
+* date_submitted      2026-04-30                          2026-05-04                          
+  discipline          Electrical                          Electrical                          
+  subject             Low voltage rough-in for Nurse Sta  Low voltage rough-in for Nurse Sta  
+  submitted_by        BrightLine Electric                 BrightLine Electric                 
+* priority            Medium                              High                                
+  assigned_to         MEP Engineer                        MEP Engineer                        
+  date_required       2026-05-07                          2026-05-07                          
+* date_answered       2026-05-07                          2026-05-12                          
+  status              Closed                              Closed                              
+* cost_impact         No                                  Yes                                 
+* schedule_impact_days0                                   3                                   
+
+PAIR 9: RFI-066 vs RFI-072  (7 days apart)
+field                 RFI-066                             RFI-072                             
+* date_submitted      2026-03-10                          2026-03-17                          
+  discipline          Civil                               Civil                               
+  subject             Retention basin bottom elevation    Retention basin bottom elevation    
+  submitted_by        Granite Civil Contractors           Granite Civil Contractors           
+* priority            Medium                              Low                                 
+  assigned_to         Civil Engineer                      Civil Engineer                      
+* date_required       2026-03-17                          2026-03-27                          
+* date_answered       2026-03-15                          2026-03-26                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 10: RFI-117 vs RFI-125  (6 days apart)
+field                 RFI-117                             RFI-125                             
+* date_submitted      2026-05-07                          2026-05-13                          
+  discipline          Architectural                       Architectural                       
+  subject             Roof parapet flashing detail        Roof parapet flashing detail        
+* submitted_by        General Contractor (self-perform)   Keystone Drywall & Framing          
+  priority            Medium                              Medium                              
+  assigned_to         Architect                           Architect                           
+* date_required       2026-05-14                          2026-05-20                          
+* date_answered       2026-05-12                          2026-05-17                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 11: RFI-188 vs RFI-190  (3 days apart)
+field                 RFI-188                             RFI-190                             
+* date_submitted      2026-08-07                          2026-08-10                          
+  discipline          Architectural                       Architectural                       
+  subject             Roof parapet flashing detail        Roof parapet flashing detail        
+* submitted_by        Desert Finish Interiors             General Contractor (self-perform)   
+  priority            Medium                              Medium                              
+  assigned_to         Architect                           Architect                           
+* date_required       2026-08-14                          2026-08-17                          
+* date_answered       2026-08-13                          2026-08-14                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 12: RFI-190 vs RFI-206  (14 days apart)
+field                 RFI-190                             RFI-206                             
+* date_submitted      2026-08-10                          2026-08-24                          
+  discipline          Architectural                       Architectural                       
+  subject             Roof parapet flashing detail        Roof parapet flashing detail        
+* submitted_by        General Contractor (self-perform)   Vantage Glass & Glazing             
+* priority            Medium                              High                                
+  assigned_to         Architect                           Architect                           
+* date_required       2026-08-17                          2026-08-27                          
+* date_answered       2026-08-14                                                              
+* status              Closed                              Void                                
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 13: RFI-046 vs RFI-051  (11 days apart)
+field                 RFI-046                             RFI-051                             
+* date_submitted      2026-02-06                          2026-02-17                          
+  discipline          Structural                          Structural                          
+  subject             Roof screen post connection         Roof screen post connection         
+  submitted_by        Redstone Concrete                   Redstone Concrete                   
+* priority            High                                Medium                              
+  assigned_to         Structural Engineer                 Structural Engineer                 
+* date_required       2026-02-09                          2026-02-24                          
+* date_answered       2026-02-10                          2026-02-28                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 14: RFI-007 vs RFI-008  (0 days apart)
+field                 RFI-007                             RFI-008                             
+  date_submitted      2025-12-01                          2025-12-01                          
+  discipline          Structural                          Structural                          
+  subject             Slab on grade joint layout          Slab on grade joint layout          
+* submitted_by        Redstone Concrete                   Apex Steel Erectors                 
+* priority            High                                Medium                              
+  assigned_to         Structural Engineer                 Structural Engineer                 
+* date_required       2025-12-04                          2025-12-08                          
+  date_answered       2025-12-05                          2025-12-05                          
+  status              Closed                              Closed                              
+* cost_impact         No                                  Yes                                 
+* schedule_impact_days0                                   5                                   
+
+PAIR 15: RFI-007 vs RFI-012  (7 days apart)
+field                 RFI-007                             RFI-012                             
+* date_submitted      2025-12-01                          2025-12-08                          
+  discipline          Structural                          Structural                          
+  subject             Slab on grade joint layout          Slab on grade joint layout          
+* submitted_by        Redstone Concrete                   Apex Steel Erectors                 
+  priority            High                                High                                
+  assigned_to         Structural Engineer                 Structural Engineer                 
+* date_required       2025-12-04                          2025-12-11                          
+* date_answered       2025-12-05                          2025-12-09                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 16: RFI-008 vs RFI-012  (7 days apart)
+field                 RFI-008                             RFI-012                             
+* date_submitted      2025-12-01                          2025-12-08                          
+  discipline          Structural                          Structural                          
+  subject             Slab on grade joint layout          Slab on grade joint layout          
+  submitted_by        Apex Steel Erectors                 Apex Steel Erectors                 
+* priority            Medium                              High                                
+  assigned_to         Structural Engineer                 Structural Engineer                 
+* date_required       2025-12-08                          2025-12-11                          
+* date_answered       2025-12-05                          2025-12-09                          
+  status              Closed                              Closed                              
+* cost_impact         Yes                                 No                                  
+* schedule_impact_days5                                   0                                   
+
+PAIR 17: RFI-044 vs RFI-047  (5 days apart)
+field                 RFI-044                             RFI-047                             
+* date_submitted      2026-02-04                          2026-02-09                          
+  discipline          Structural                          Structural                          
+  subject             Slab on grade joint layout          Slab on grade joint layout          
+  submitted_by        Apex Steel Erectors                 Apex Steel Erectors                 
+* priority            Medium                              High                                
+  assigned_to         Structural Engineer                 Structural Engineer                 
+* date_required       2026-02-11                          2026-02-12                          
+* date_answered                                           2026-02-11                          
+* status              Void                                Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 18: RFI-019 vs RFI-022  (5 days apart)
+field                 RFI-019                             RFI-022                             
+* date_submitted      2025-12-25                          2025-12-30                          
+  discipline          Civil                               Civil                               
+  subject             Water service tie-in location       Water service tie-in location       
+  submitted_by        Granite Civil Contractors           Granite Civil Contractors           
+* priority            Medium                              High                                
+  assigned_to         Civil Engineer                      Civil Engineer                      
+* date_required       2026-01-01                          2026-01-02                          
+* date_answered       2026-01-01                          2026-01-02                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
+
+PAIR 19: RFI-034 vs RFI-035  (0 days apart)
+field                 RFI-034                             RFI-035                             
+  date_submitted      2026-01-20                          2026-01-20                          
+  discipline          Civil                               Civil                               
+  subject             Water service tie-in location       Water service tie-in location       
+  submitted_by        Granite Civil Contractors           Granite Civil Contractors           
+* priority            Medium                              High                                
+  assigned_to         Civil Engineer                      Civil Engineer                      
+* date_required       2026-01-27                          2026-01-23                          
+* date_answered       2026-01-31                          2026-01-23                          
+  status              Closed                              Closed                              
+  cost_impact         No                                  No                                  
+  schedule_impact_days0                                   0                                   
