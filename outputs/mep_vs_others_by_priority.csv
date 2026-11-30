@@ -1,0 +1,7 @@
+mep,priority,rfis,average_days,median_days,longest_days,pct_on_time
+All others,High,38,4.8,4.0,15.0,29.0
+All others,Medium,65,7.2,5.0,32.0,72.0
+All others,Low,25,10.0,8.0,42.0,72.0
+MEP Engineer,High,23,6.3,6.0,15.0,17.0
+MEP Engineer,Medium,55,11.2,10.0,25.0,31.0
+MEP Engineer,Low,15,12.8,12.0,26.0,40.0
