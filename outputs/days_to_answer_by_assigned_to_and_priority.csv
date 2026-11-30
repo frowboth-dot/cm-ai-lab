@@ -1,0 +1,16 @@
+assigned_to,priority,rfis,average_days,median_days,longest_days,pct_on_time
+Architect,High,18,4.7,4.0,15.0,33.0
+Architect,Medium,37,7.6,6.0,32.0,68.0
+Architect,Low,11,8.9,6.0,29.0,73.0
+Civil Engineer,High,5,5.2,5.0,9.0,40.0
+Civil Engineer,Medium,8,5.2,4.5,11.0,88.0
+Civil Engineer,Low,8,8.9,7.0,22.0,75.0
+MEP Engineer,High,23,6.3,6.0,15.0,17.0
+MEP Engineer,Medium,55,11.2,10.0,25.0,31.0
+MEP Engineer,Low,15,12.8,12.0,26.0,40.0
+Owner,High,3,8.0,8.0,9.0,0.0
+Owner,Medium,3,19.7,27.0,28.0,33.0
+Owner,Low,2,27.5,27.5,42.0,0.0
+Structural Engineer,High,12,4.1,4.0,8.0,25.0
+Structural Engineer,Medium,17,5.2,4.0,11.0,82.0
+Structural Engineer,Low,4,6.8,7.0,9.0,100.0

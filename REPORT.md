@@ -45,3 +45,31 @@ No problems found: no answers dated before submission, no Closed RFIs missing an
 ## How to check one number by hand in Excel
 
 Open `rfi_log.csv`, filter `discipline` = Fire Protection and `status` = Closed (19 rows). In a new column, subtract `date_submitted` from `date_answered`, then take the `AVERAGE` of that column. It should give **11.3**.
+
+## Does Priority Speed Up Answers?
+
+**The question.** Do High priority RFIs actually get answered faster than Medium and Low ones, or is the priority label just a label? And does the answer change depending on who the RFI is assigned to, especially the MEP Engineer?
+
+**Why it matters.** Priority sets the due date (High = 3 days, Medium = 7, Low = 10). If a High label does not buy faster answers, the team gains nothing by marking RFIs High, and a flood of High RFIs may just crowd out the rest. If it does speed things up, it is worth using carefully.
+
+*Method: calendar days, Void RFIs left out, Closed RFIs only (221). Script: `priority_analysis.py`. Tables: `outputs/days_to_answer_by_priority.csv`, `outputs/days_to_answer_by_assigned_to_and_priority.csv`, `outputs/mep_vs_others_by_priority.csv`.*
+
+| Priority | RFIs | Average days | Median days | Answered by due date |
+|---|---|---|---|---|
+| High | 61 | 5.4 | 5 | 25% |
+| Medium | 120 | 9.0 | 7 | 53% |
+| Low | 40 | 11.1 | 9.5 | 60% |
+
+![Average days to answer by priority](outputs/avg_days_by_priority.png)
+
+**The answer.** **Yes, High priority RFIs are answered faster, but not fast enough to meet their own deadline.**
+
+- High RFIs average 5.4 days versus 9.0 for Medium and 11.1 for Low. The medians (5, 7, 9.5) show the same order, so a few unusual RFIs are not driving it.
+- The High deadline is only 3 days, so **only 25% of High RFIs were answered on time**, the worst rate of the three. Low RFIs, with a 10-day window, were on time 60% of the time. The label buys speed but also sets a much tighter bar.
+- **The pattern holds for every assignee**, so it isn't an artifact of who gets the High RFIs. High is fastest for the Architect (4.7 vs 7.6 Medium), Structural Engineer (4.1 vs 5.2), and MEP Engineer (6.3 vs 11.2). The Civil Engineer's High and Medium times are equal (5.2 each) on very small counts.
+- **The MEP Engineer is slower at every priority level**: High 6.3 days (others 4.8), Medium 11.2 (others 7.2), Low 12.8 (others 10.0). Their High RFIs are on time only 17% of the time, versus 29% for the others. The MEP Engineer's *High* RFIs are about as fast as other assignees' *Medium* ones.
+- Owner RFIs are too few (8 in total) to draw conclusions from.
+
+**Caution.** This shows that High goes with faster answers, not that the label alone causes it. High RFIs may be simpler, or more urgent questions may get a quicker look anyway. This is an average comparison, not a statistical test.
+
+**How to check the High average by hand in Excel:** filter `priority` = High and `status` = Closed (61 rows), add a column `=I2-B2` (date_answered minus date_submitted), and average the visible cells. It should come out to **5.4**.

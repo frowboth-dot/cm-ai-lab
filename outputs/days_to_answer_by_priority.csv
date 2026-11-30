@@ -1,0 +1,4 @@
+priority,rfis,average_days,median_days,longest_days,pct_on_time
+High,61,5.4,5.0,15.0,25.0
+Medium,120,9.0,7.0,32.0,53.0
+Low,40,11.1,9.5,42.0,60.0
